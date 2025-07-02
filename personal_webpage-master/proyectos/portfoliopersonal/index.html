@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>
+    Portafolio Personal - Blog de un developer chileno
+  </title>
+  <base href="/" />
+  <link rel="icon" href="/images/shibagod.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="/images/shibagod.ico" type="image/x-icon">
+  <link href="/tw_style.css" rel="stylesheet" />  
+</head>
+
+<body data-instant-intensity="viewport" class="bg-gray-900 text-gray-100 min-h-screen flex flex-col">
+  <header class="bg-black text-white border-gray-800">
+    <div class="flex justify-center items-center w-full py-2">
+      <div class="text-3xl font-bold orbitron text-center px-4 md:pt-1">
+        <a class="hover:text-gray-300" href="/">BLOG DE UN DEVELOPER CHILENO</a>
+        <p class="text-xl text-gray-400 roboto" style="font-weight: 400;">Narrando el camino más difícil que encontrar pega sin pituto: el crear una empresa de videojuegos chilena</p>
+      </div>
+    </div>
+    <!-- Iconos sociales -->
+    <div class="flex justify-center items-center w-full">
+        <a class="svg-icon text-lg hover:text-gray-300 transition-transform duration-300 ease-in-out transform hover:scale-105 px-4"
+        href="https://www.linkedin.com/in/francisconavarroflores/" target="_blank" rel="noopener noreferrer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="width: 1.150rem; height: 1.150rem;">
+          <path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z" />
+        </svg>
+      </a>
+      <a class="svg-icon text-lg hover:text-gray-300 transition-transform duration-300 ease-in-out transform hover:scale-105 px-4"
+        href="https://github.com/francisconavarrof" target="_blank" rel="noopener noreferrer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512" style="width: 1.150rem; height: 1.150rem;">
+          <path fill="currentColor" d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3 .7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3 .3 2.9 2.3 3.9 1.6 1 3.6 .7 4.3-.7 .7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3 .7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3 .7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
+        </svg>
+      </a>
+    </div>
+    <!-- Menu Links -->
+    <nav class="w-full mx-auto max-w-full flex-wrap justify-between items-center pt-4 border-white">
+      <button class="flex items-center justify-center w-full px-4 py-2 hover:text-gray-300 transition-transform duration-300 ease-in-out transform md:hidden" id="menu-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 1.150rem; height: 1.150rem;">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+      <div class="hidden md:flex w-full justify-center pb-2" id="menu-links">
+          <a class="block text-center text-white hover:text-black px-6 py-4 font-bold hover:bg-yellow-100 border-b-4 border-transparent" href="/">Inicio</a>
+          
+          <a class="block text-center text-white hover:text-black px-6 py-4 font-bold hover:bg-yellow-100 border-b-4 border-transparent" href="/posts/">Blog</a>
+          <a class="block text-center text-white hover:text-black px-6 py-4 font-bold hover:bg-yellow-100 border-b-4 border-transparent" href="/feed/">Feed</a>
+          <a class="block text-center text-white hover:text-black px-6 py-4 font-bold hover:bg-yellow-100 border-b-4 border-yellow-400" href="/proyectos/">Proyectos</a>
+      </div>
+    </nav>
+    <script>
+      // Script para el menú hamburguesa
+      document.getElementById('menu-btn').addEventListener('click', function () {
+        document.getElementById('menu-links').classList.toggle('hidden');
+      });
+    </script>
+  </header>
+
+
+<!-- ----------------------------------------------------------------
+PROYECTO DESTACADO (PORTAFOLIO PERSONAL) 
+---------------------------------------------------------------- -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 mb-16">
+    <!-- Encabezado de la sección -->
+
+    <!-- Título con fondo gif animado para móviles y normal para escritorio jeje -->
+    <div class="text-center mb-12 relative">
+      <!-- Versión escritorio (normal) -->
+      <h1 class="text-3xl md:text-4xl font-bold mb-4 orbitron hidden md:block">PORTAFOLIO PERSONAL</h1>
+      
+      <!-- Versión móvil con gif de fondo mejorado -->
+      <div class="relative md:hidden">
+        <!-- Fondo gif con overlay para destacar -->
+        <div class="absolute inset-0 overflow-hidden">
+          <!-- Aumentamos opacidad y añadimos filtros para más brillo -->
+          <img src="../../images/matrix_big.gif" alt="Matrix code" 
+               class="w-full h-full object-cover opacity-60 filter saturate-150 contrast-125">
+               
+          <!-- Overlay con gradiente en lugar de negro sólido -->
+          <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black/60 mix-blend-multiply"></div>
+          
+          <!-- Capa de brillo adicional -->
+          <div class="absolute inset-0 bg-fuchsia-900/10 mix-blend-overlay"></div>
+        </div>
+        
+        <!-- Texto sobre el gif con efecto de resplandor -->
+        <h1 class="text-3xl font-bold py-6 orbitron relative z-10" 
+            style="text-shadow: 
+                  0 0 5px rgba(255, 255, 255, 0.6),  /* Brillo blanco cercano */
+                  0 0 10px rgba(232, 121, 249, 0.7), /* Brillo fuchsia medio */
+                  0 0 15px rgba(192, 132, 252, 0.5); /* Brillo púrpura lejano */
+                  ">
+          <span class="relative text-white">_[ PORTAFOLIO PERSONAL</span> 
+          <!-- Ya no necesitamos el span absoluto ni el span relativo interior -->
+        </h1>
+      </div>
+    </div>
+  
+    <!-- Contenedor del proyecto con efecto de cristal -->
+    <div class="max-w-7xl mx-auto relative">
+      <!-- Borde con gradiente animado -->
+<!--       <div class="absolute inset-0 rounded-2xl bg-gradient-to-br from-purple-600 via-fuchsia-500 to-rose-400 opacity-70 blur-[2px] transition-all duration-500 group-hover:opacity-100 pointer-events-none"></div>      
+ -->      <!-- Contenido principal -->
+      <div class="relative p-1 rounded-2xl">
+        <div class="bg-black/90 rounded-2xl overflow-hidden">
+          
+          <!-- Vista escritorio -->
+<div class="hidden md:block">
+    <div class="flex">
+      <!-- Columna izquierda: Galería de imágenes -->
+      <div class="w-1/3 p-4">
+        <div class="grid grid-cols-2 gap-3 bg-gray-900/50 rounded-xl p-4">
+          <div class="aspect-video overflow-hidden rounded-lg shadow-lg">
+            <img src="../../images/sitiowebpersonal.png" alt="Portfolio Personal" class="w-full h-full object-cover"/>
+          </div>
+          <div class="aspect-video overflow-hidden rounded-lg shadow-lg">
+            <img src="../../images/1mokup.png" alt="Versión WordPress" class="w-full h-full object-cover"/>
+          </div>
+          <div class="aspect-video overflow-hidden rounded-lg shadow-lg">
+            <img src="../../images/3mokup.png" alt="Versión AWS" class="w-full h-full object-cover"/>
+          </div>
+          <div class="aspect-video overflow-hidden rounded-lg shadow-lg">
+            <img src="../../images/migracion.png" alt="Versión GitHub Pages" class="w-full h-full object-cover"/>
+          </div>
+
+<!-- Lightbox para visualizar imágenes a pantalla completa -->
+<div id="lightbox" class="fixed inset-0 bg-black/90 z-50 flex items-center justify-center hidden transition-opacity duration-300">
+  <!-- Botón X para cerrar -->
+  <button id="close-lightbox" class="absolute top-4 right-4 text-white hover:text-gray-300 z-10">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+    </svg>
+  </button>
+  
+  <!-- Contenedor de la imagen ampliada -->
+  <div class="w-full h-full p-4 sm:p-8 md:p-12 flex items-center justify-center">
+    <img id="lightbox-img" src="" alt="Imagen ampliada" class="max-w-full max-h-full object-contain rounded-lg cursor-pointer shadow-2xl transform transition-transform duration-300" />
+  </div>
+</div>
+
+<script>
+  // Función para manejar el lightbox de imágenes
+  document.addEventListener('DOMContentLoaded', function() {
+    // Seleccionar todos los contenedores de imágenes de la galería
+    const galleryImages = document.querySelectorAll('.aspect-video img');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const closeLightboxBtn = document.getElementById('close-lightbox');
+    
+    // Función para abrir el lightbox
+    function openLightbox(imgSrc, imgAlt) {
+      lightboxImg.src = imgSrc;
+      lightboxImg.alt = imgAlt;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('opacity-100');
+      document.body.style.overflow = 'hidden'; // Prevenir scroll
+    }
+    
+    // Función para cerrar el lightbox
+    function closeLightbox() {
+      lightbox.classList.add('opacity-0');
+      setTimeout(() => {
+        lightbox.classList.add('hidden');
+        document.body.style.overflow = ''; // Restaurar scroll
+      }, 300);
+    }
+    
+    // Añadir evento clic a cada imagen de la galería
+    galleryImages.forEach(img => {
+      img.classList.add('cursor-pointer'); // Añadir cursor pointer para indicar que es clicable
+      img.addEventListener('click', function() {
+        openLightbox(this.src, this.alt);
+      });
+    });
+    
+    // Cerrar lightbox al hacer clic en la X
+    closeLightboxBtn.addEventListener('click', closeLightbox);
+    
+    // Cerrar lightbox al hacer clic en la imagen
+    lightboxImg.addEventListener('click', function(e) {
+      e.stopPropagation(); // Evitar que se propague al contenedor
+      closeLightbox();
+    });
+    
+    // Cerrar lightbox al hacer clic en el fondo
+    lightbox.addEventListener('click', closeLightbox);
+    
+    // Evitar que se cierre cuando se hace clic en la imagen
+    lightboxImg.addEventListener('click', function(e) {
+      e.stopPropagation();
+      closeLightbox();
+    });
+    
+    // Manejar tecla Escape para cerrar
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+        closeLightbox();
+      }
+    });
+  });
+</script>
+
+
+
+        </div>
+        
+        <!-- Botón Ver Evolución -->
+        <div class="mt-3">
+          <button onclick="toggleAccordion('desktop-timeline')" 
+                  class="w-full relative group overflow-hidden
+                         cursor-pointer
+                         backdrop-blur bg-gradient-to-r from-violet-800/30 to-fuchsia-800/30 
+                         border border-fuchsia-500/40 shadow-lg shadow-fuchsia-900/20
+                         py-3 px-5 rounded-lg 
+                         transition-all duration-300
+                         hover:shadow-fuchsia-500/30 hover:border-fuchsia-400/70">
+                         
+            <!-- Efecto de glow en hover -->
+            <div class="absolute inset-0 bg-gradient-to-r from-violet-600 via-fuchsia-500 to-pink-500 opacity-0 group-hover:opacity-20 group-hover:blur-xl transition-all duration-500"></div>
+            
+            <!-- Borde inferior brillante -->
+            <div class="absolute bottom-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-fuchsia-400/70 to-transparent"></div>
+            
+            <!-- Contenido del botón -->
+            <div class="relative flex items-center justify-center gap-2 text-white font-bold transform group-hover:scale-105 transition-transform duration-300">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-fuchsia-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7" />
+              </svg>
+              <span class="tracking-wide">VER EVOLUCIÓN</span>
+            </div>
+          </button>
+        </div>
+      
+      </div>
+      
+      <!-- Columna derecha: Información del proyecto -->
+      <div class="w-1/3 p-6">
+        <div class="flex justify-start justify-between mb-4">
+          <span class="text-sm text-gray-400">PROYECTO PERSONAL • 2025</span>
+
+        </div>
+        
+        <h2 class="text-2xl font-bold mb-4">Portfolio Personal</h2>
+        
+        <p class="text-gray-300 mb-6 text-sm">
+          Primera creación digital hecha con la santa trinidad de la programación: HTML, CSS y JavaScript.
+          <br>
+          Sin CI/CD porque este humilde proyecto no lo necesita.
+          <br>
+          La regla es simple: no poner porno.
+        </p>
+        
+        
+        
+        <!-- Barra de progreso compacta -->
+        <div class="mt-4">
+          <div class="flex justify-between text-xs mb-1">
+            <span>Progreso</span>
+            <span>100%</span>
+          </div>
+          <div class="w-full h-2.5 bg-gray-800/80 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-green-500 to-emerald-400" style="width: 100%;"></div>
+          </div>
+        </div>
+      </div>
+
+            <!-- Columna ultra derecha jaja: Tecnologias Ocupadas  -->
+            <div class="w-1/3 p-6">
+              <div class="flex justify-end mb-4"> 
+                <div class="bg-white rounded-full p-1 shadow-lg">
+                  <span class="text-slate-900 text-xs font-bold px-2">100% COMPLETADO</span>
+                </div>
+              </div>
+              
+              
+                
+                <div>
+                  <h3 class="text-sm font-bold mb-2 text-gray-400">CARACTERÍSTICAS DESTACADAS</h3>
+                  <ul class="text-gray-300 space-y-1 text-sm">
+                    <li class="flex items-start">
+                      <svg class="h-5 w-5 text-green-500 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                      Diseño totalmente responsive
+                    </li>
+                    <li class="flex items-start">
+                      <svg class="h-5 w-5 text-green-500 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                      Optimizado para SEO
+                    </li>
+                    <li class="flex items-start">
+                      <svg class="h-5 w-5 text-green-500 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                      Deploy hecho en GitHub Pages (somos humildes)
+                    </li>
+                  </ul>
+                </div>
+
+
+                <div class="pt-8 space-y-3">
+                  <div>
+                    <h3 class="text-sm font-bold mb-2 text-gray-400">TECNOLOGÍAS UTILIZADAS</h3>
+                    <div class="flex flex-wrap gap-2">
+                      <span class="bg-blue-600/20 text-blue-400 text-xs px-3 py-1 rounded-full border border-blue-600/30">HTML5</span>
+                      <span class="bg-blue-600/20 text-blue-400 text-xs px-3 py-1 rounded-full border border-blue-600/30">TailwindCSS</span>
+                      <span class="bg-blue-600/20 text-blue-400 text-xs px-3 py-1 rounded-full border border-blue-600/30">JavaScript</span>
+                    </div>
+                  </div>
+                  
+        
+                </div>
+
+
+
+
+              </div>
+              
+            </div>
+    </div>
+    
+    <!-- Timeline compacto que aparece/desaparece debajo -->
+    <div id="desktop-timeline" class="max-sm:hidden max-md:hidden px-4 py-4 mt-2 mb-4 overflow-hidden transition-all duration-500 ease-in-out bg-gray-900/30 rounded-b-xl" style="max-height: 0px; opacity: 0;">
+      <h3 class="text-sm font-bold mb-3 text-gray-400">HISTORIA DEL PROYECTO</h3>
+      
+      <div class="flex space-x-4">
+        <!-- Etapa 1 -->
+        <div class="w-1/4 p-2 bg-gray-900/40 rounded-lg border border-gray-800">
+          <div class="flex items-center mb-1">
+            <div class="h-3 w-3 rounded-full bg-amber-500 mr-2"></div>
+            <h4 class="text-xs font-semibold">La idea inicial</h4>
+          </div>
+          <span class="text-[10px] text-gray-500 block mb-1">Dic 2023</span>
+          <p class="text-[10px] text-gray-400">Si soy informático y no tengo página web, estoy más perdido que Wally en una convención de camisetas a rayas.</p>
+        </div>
+        
+        <!-- Etapa 2 -->
+        <div class="w-1/4 p-2 bg-gray-900/40 rounded-lg border border-gray-800">
+          <div class="flex items-center mb-1">
+            <div class="h-3 w-3 rounded-full bg-orange-500 mr-2"></div>
+            <h4 class="text-xs font-semibold">WordPress</h4>
+          </div>
+          <span class="text-[10px] text-gray-500 block mb-1">Dic 2023</span>
+          <p class="text-[10px] text-gray-400">Primera versión implementada en WordPress utilizando un tema personalizado. El tema personalizado me quedó gustando y de ahí nos inspiramos.</p>
+        </div>
+        
+        <!-- Etapa 3 -->
+        <div class="w-1/4 p-2 bg-gray-900/40 rounded-lg border border-gray-800">
+          <div class="flex items-center mb-1">
+            <div class="h-3 w-3 rounded-full bg-rose-500 mr-2"></div>
+            <h4 class="text-xs font-semibold">Migración a AWS</h4>
+          </div>
+          <span class="text-[10px] text-gray-500 block mb-1">Mar 2024</span>
+          <p class="text-[10px] text-gray-400">Wordpress era poco personalizable en los planes más baratos. Así que aplicamos scraping, lo portamos a HTML/CSS/JS y la desplegamos en Amazon S3.</p>
+        </div>
+        
+        <!-- Etapa 4 -->
+        <div class="w-1/4 p-2 bg-gray-900/40 rounded-lg border border-gray-800">
+          <div class="flex items-center mb-1">
+            <div class="h-3 w-3 rounded-full bg-green-500 mr-2"></div>
+            <h4 class="text-xs font-semibold">Migración a GitHub Pages</h4>
+          </div>
+          <span class="text-[10px] text-gray-500 block mb-1">Mar 2025</span>
+          <p class="text-[10px] text-gray-400">Después de un año AWS deja de ser gratuito cabros así que movimos el sitio web a Github Pages. También aprendimos la lección de no comprar dominios web por GoDaddy jeje (porque son baratos pero renovarlos es terrible caro).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+          
+          <!-- Vista móvil -->
+          <div class="block md:hidden">
+            <!-- Cabecera con imagen -->
+            <div class="relative">
+              <img src="../../images/sitiowebpersonal.png" alt="Portfolio Personal" class="w-full h-48 object-cover"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent">
+                <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                  <h2 class="text-xl font-bold text-white">Portfolio Personal</h2>
+                  <div class="bg-white rounded-full p-1 shadow-lg">
+                    <span class="text-slate-900 text-[10px] font-bold px-1.5">100%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Información del proyecto -->
+            <div class="p-4">
+              <span class="text-xs text-gray-400 block mb-3">PROYECTO PERSONAL • 2025</span>
+              
+              <p class="text-gray-300 text-sm mb-4">
+                Primera creación digital hecha con la santa trinidad de la programación: HTML, CSS y JavaScript.
+                <br>
+                Sin CI/CD porque este humilde proyecto no lo necesita.
+                <br>
+                La regla es simple: no poner porno.
+              <div class="space-y-4 mb-4">
+                <div>
+                  <h3 class="text-xs font-bold mb-2 text-gray-400">TECNOLOGÍAS</h3>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="bg-blue-600/20 text-blue-400 text-xs px-2.5 py-0.5 rounded-full border border-blue-600/30">HTML5</span>
+                    <span class="bg-blue-600/20 text-blue-400 text-xs px-2.5 py-0.5 rounded-full border border-blue-600/30">TailwindCSS</span>
+                    <span class="bg-blue-600/20 text-blue-400 text-xs px-2.5 py-0.5 rounded-full border border-blue-600/30">JavaScript</span>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Barra de progreso y botón -->
+              <div class="mt-4">
+                <div class="flex justify-between text-xs mb-1">
+                  <span>Progreso</span>
+                  <span>100%</span>
+                </div>
+                <div class="w-full h-2.5 bg-gray-800/80 rounded-full overflow-hidden mb-4">
+                  <div class="h-full bg-gradient-to-r from-green-500 to-emerald-400" style="width: 100%;"></div>
+                </div>
+                
+                <button onclick="toggleAccordion('mobile-timeline')" class="block w-full relative bg-gradient-to-r from-violet-800 to-fuchsia-700 border border-fuchsia-500/40 text-white font-bold py-2.5 px-4 rounded-lg text-center shadow-lg hover:shadow-fuchsia-500/30 hover:border-fuchsia-400/70 transition-all duration-300">
+                    Ver Evolución
+                  </button>
+              </div>
+
+
+
+              <div id="mobile-timeline" class="mt-5  overflow-hidden transition-all duration-500 ease-in-out">
+                <h3 class="py-4 text-sm font-bold mb-4 relative inline-block">
+
+                  <span class="relative text-white">HISTORIA DEL PROYECTO</span>
+                </h3>
+                
+                <!-- Timeline con tarjetas estilo Discord Nitro (paleta fuchsia/púrpura) -->
+                <div class="space-y-4">
+                  <!-- Etapa 1 --> 
+                  <div class="bg-gradient-to-r from-violet-900/30 to-purple-800/20 rounded-lg p-3.5 border border-purple-500/40 shadow-lg relative group">
+                    <!-- Brillo del borde al hacer hover -->
+                    <div class="absolute inset-0 rounded-lg bg-gradient-to-r from-fuchsia-400/0 via-fuchsia-400/30 to-fuchsia-400/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                    
+                    <div class="flex items-center mb-2">
+                      <!-- Ícono con brillo -->
+                      <div class="h-4 w-4 rounded-full bg-gradient-to-r from-fuchsia-300 to-purple-500 mr-2 shadow-md shadow-fuchsia-500/50"></div>
+                      <h4 class="text-sm font-semibold text-fuchsia-200 mr-auto">La idea inicial</h4>
+                      <span class="text-xs bg-black/30 text-fuchsia-300 px-2 py-0.5 rounded-full">Dic 2023</span>
+                    </div>
+                    
+                    <p class="text-xs text-gray-100">Si soy informático y no tengo página web, estoy más perdido que Wally en una convención de camisetas a rayas.</p>
+                  </div>
+                  
+                  <!-- Etapa 2 -->
+                  <div class="mt-8 bg-gradient-to-r from-purple-900/30 to-fuchsia-900/20 rounded-lg p-3.5 border border-fuchsia-500/40 shadow-lg relative group">
+                    <!-- Brillo del borde al hacer hover -->
+                    <div class="absolute inset-0 rounded-lg bg-gradient-to-r from-violet-400/0 via-violet-400/30 to-violet-400/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                    
+                    <div class="flex items-center mb-2">
+                      <div class="h-4 w-4 rounded-full bg-gradient-to-r from-violet-300 to-fuchsia-500 mr-2 shadow-md shadow-violet-500/50"></div>
+                      <h4 class="text-sm font-semibold text-violet-200 mr-auto">WordPress</h4>
+                      <span class="text-xs bg-black/30 text-violet-300 px-2 py-0.5 rounded-full">Dic 2023</span>
+                    </div>
+                    
+                    <p class="text-xs text-gray-100">Primera versión implementada en WordPress utilizando un tema personalizado. El tema personalizado me quedó gustando y de ahí nos inspiramos.</p>
+                  </div>
+                  
+                  <!-- Etapa 3 -->
+                  <div class="mt-8 bg-gradient-to-r from-fuchsia-900/30 to-purple-800/20 rounded-lg p-3.5 border border-violet-500/40 shadow-lg relative group">
+                    <!-- Brillo del borde al hacer hover -->
+                    <div class="absolute inset-0 rounded-lg bg-gradient-to-r from-pink-400/0 via-pink-400/30 to-pink-400/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                    
+                    <div class="flex items-center mb-2">
+                      <div class="h-4 w-4 rounded-full bg-gradient-to-r from-pink-300 to-pink-500 mr-2 shadow-md shadow-pink-500/50"></div>
+                      <h4 class="text-sm font-semibold text-pink-200 mr-auto">Migración a AWS</h4>
+                      <span class="text-xs bg-black/30 text-pink-300 px-2 py-0.5 rounded-full">Mar 2024</span>
+                    </div>
+                    
+                    <p class="text-xs text-gray-100">Wordpress era poco personalizable en los planes más baratos. Así que aplicamos scraping, lo portamos a HTML/CSS/JS y la desplegamos en Amazon S3.</p>
+                  </div>
+                  
+                  <!-- Etapa 4 -->
+                  <div class="mt-8 bg-gradient-to-r from-pink-900/30 to-fuchsia-800/20 rounded-lg p-3.5 border border-pink-500/40 shadow-lg relative group">
+                    <!-- Brillo del borde al hacer hover -->
+                    <div class="absolute inset-0 rounded-lg bg-gradient-to-r from-purple-400/0 via-purple-400/30 to-purple-400/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                    
+                    <div class="flex items-center mb-2">
+                      <div class="h-4 w-4 rounded-full bg-gradient-to-r from-purple-300 to-purple-500 mr-2 shadow-md shadow-purple-500/50"></div>
+                      <h4 class="text-sm font-semibold text-purple-200 mr-auto">Migración a GitHub Pages</h4>
+                      <span class="text-xs bg-black/30 text-purple-300 px-2 py-0.5 rounded-full">Mar 2025</span>
+                    </div>
+                    
+                    <p class="text-xs text-gray-100">Después de un año AWS deja de ser gratuito cabros así que movimos el sitio web a Github Pages. También aprendimos la lección de no comprar dominios web por GoDaddy jeje (porque son baratos pero renovarlos es terrible caro).</p>
+                  </div>
+                </div>
+              
+
+              </div>
+              
+              <!-- Estilos mejorados para la animación de brillos púrpura/fuchsia -->
+              <style>
+                /* Animación de brillo púrpura para los elementos del timeline */
+                @keyframes discord-glow {
+                  0%, 100% { filter: drop-shadow(0 0 2px rgba(232, 121, 249, 0.3)); } /* Color fuchsia */
+                  50% { filter: drop-shadow(0 0 4px rgba(192, 132, 252, 0.5)); } /* Color púrpura */
+                }
+                
+                #mobile-timeline .rounded-full {
+                  animation: discord-glow 2s ease-in-out infinite;
+                }
+              </style>
+
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- ----------------------------------------------------------------
+footer nuevo
+---------------------------------------------------------------- -->
+
+
+<footer class="py-8 text-center" style="display: flex; align-items: center; justify-content: center; flex-direction: column;">
+  <div style="display: flex; align-items: center; justify-content: center; text-align: center;">
+    <div style="display: inline-flex; align-items: center;">
+      <span style="padding-left: 8px;">Blog de un developer chileno - 2025</span>
+    </div>
+  </div>
+</footer>
+  <!-- ----------------------------------------------------------------
+-
+---------------------------------------------------------------- -->
+
+<!-- Estos estilos inline solo son para que la función JS de abajo funcione bro-->
+
+<style>
+  #desktop-timeline, #mobile-timeline {
+    transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    opacity: 0; 
+    max-height: 0; 
+    overflow: hidden; /* Importante: overflow hidden por defecto */
+  }
+</style>
+
+<script>
+  function toggleAccordion(id) {
+    const element = document.getElementById(id);
+    if (!element) return; 
+
+    // Comprueba si está cerrado (maxHeight es 0px o no está definido)
+    const isClosed = !element.style.maxHeight || element.style.maxHeight === '0px';
+
+    if (isClosed) {
+      // --- Abriendo ---
+      // Calcula la altura necesaria y aplica los estilos para abrir
+      element.style.maxHeight = element.scrollHeight + 'px';
+      element.style.opacity = '1';
+      
+      // Scroll suave hacia el inicio del elemento DESPUÉS de que empiece la animación
+      setTimeout(() => {
+        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 150); // Pequeño delay
+
+    } else {
+      // --- Cerrando ---
+      // Simplemente revierte los estilos para cerrar
+      element.style.maxHeight = '0px';
+      element.style.opacity = '0';
+    }
+  }
+
+  // (Opcional pero bueno) Asegurar estado inicial al cargar
+  // Si ya tienes los estilos en el <style> o inline en el HTML, esto es redundante
+  // Pero no hace daño tenerlo como respaldo.
+  document.addEventListener('DOMContentLoaded', () => {
+    ['desktop-timeline', 'mobile-timeline'].forEach(id => {
+      const el = document.getElementById(id);
+      // Asegura que los estilos iniciales estén aplicados si no lo estaban
+      if (el && !el.style.maxHeight) { 
+        el.style.maxHeight = '0px';
+        el.style.opacity = '0';
+        // el.style.overflow = 'hidden'; // Ya está en el CSS
+      }
+    });
+  });
+</script>
+
+<script src="//instant.page/5.2.0" type="module" 
+integrity="sha384-jnZyxPjiipYXnSU0ygqeac2q7CVYMbh84q0uHVRRxEtvFPiQYbXWUorga2aqZJ0z"></script>
+</body>
+
+</html>
