@@ -4,7 +4,7 @@
 
 ## 🎯 ¿Qué onda con este repo?
 
-Este repositorio es el resultado de nuestro **repaso intensivo de Git** donde hicimos:
+Este repositorio es el resultado de nuestro **repaso intensivo de Git** donde hicimos_:
 
 ### 📋 Los Pasos que Hicimos:
 
